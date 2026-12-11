@@ -8,6 +8,22 @@
 [![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![No telemetry](https://img.shields.io/badge/telemetry-none-17b897)](#local-audit-trail)
 
+## FreshCtx Enterprise
+
+Bring one consequential agent workflow into a customer-controlled evidence workspace, with guided integration, acceptance testing, and handover.
+
+**Initial 30-day engagement: $2,500 USD, excluding applicable taxes. Optional continuation: $499/month for the same scope, with no automatic renewal.**
+
+- One organization, one workflow, and up to three agent identities.
+- One customer-controlled installation across development and staging.
+- Search and filter recorded evidence; export JSONL and CSV; see collection status and visibility gaps.
+- $1,250 at kickoff and $1,250 after the agreed acceptance demonstration.
+
+[Explore FreshCtx Enterprise](https://freshctx.com/enterprise) · [Discuss your workflow](https://freshctx.com/enterprise#request-enterprise) · [Email FreshCtx](mailto:freshctx@hyperwise.io)
+
+Core remains free under Apache-2.0, including commercial and production use, with no required account, telemetry, license key, usage cap, or forced Enterprise upgrade. Enterprise payment applies only to the separate workspace and contracted services.
+
+
 ![FreshCtx freshness boundary intercepting stale inputs before an agent action](docs/assets/freshctx-social-preview.png)
 
 An agent can make the right decision from accurate information and still take the wrong action: the file, database row, API response, or MCP resource it relied on changed between **reasoning** and **execution**.
@@ -556,7 +572,13 @@ To guard an MCP server's consequential tools at the native `tools/call` boundary
 
 If FreshCtx is useful in your work, consider starring the repository so other developers can find it.
 
-Community includes the complete Core runtime, six adapters, schemas, examples, and compatibility tests for local developer use. Using FreshCtx in a consequential or regulated workflow? Hyperwise LLC is working with design partners on organizational freshness controls, managed integrations, evidence, and deployment support. Contact `freshctx@hyperwise.io`. This does not announce a hosted service, control plane, enterprise edition, or SLA.
+Community includes the complete released Core runtime, six adapters, framework integrations, schemas, examples, and compatibility tests. Core remains available for commercial and production use under Apache-2.0 without registration or a paid agreement.
+
+FreshCtx Enterprise adds a separate customer-controlled evidence workspace, workflow integration, acceptance demonstration, operating instructions, and handover. The initial 30-day engagement covers one organization, one workflow, up to three agent identities, and development and staging in one installation. The price is $2,500 USD excluding applicable taxes: $1,250 at kickoff and $1,250 after the agreed acceptance demonstration. Optional continuation is $499/month for the same scope, with no automatic renewal. Production rollout, additional workflows, and expanded coverage are quoted separately.
+
+**Beyond this engagement:** SSO, organization-wide roles, central policy distribution and hosted operation are planned extensions. They are not included in the initial engagement. Production SLAs are also outside the included scope.
+
+[View scope, pricing, and acceptance criteria](https://freshctx.com/enterprise) or contact `freshctx@hyperwise.io`. Core has no commercial-use cutoff and does not require Enterprise enrollment.
 
 ## Developer documentation
 
@@ -585,3 +607,4 @@ python -m build
 ```
 
 The repository release workflow is manual and build-only. It tests the release, builds the wheel and source archive, verifies wheel installation, and stores workflow artifacts. PyPI publication remains a separate explicitly authorized step.
+
